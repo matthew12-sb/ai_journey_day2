@@ -1,3 +1,8 @@
+import datetime
+
 from africa_ai_utils import greet_builder
 
-print(greet_builder("Matthew")) 
+x = datetime.datetime.now()
+
+print(greet_builder("Matthew"))
+print(x)
